@@ -1,5 +1,7 @@
 # EasyHelp ♿ - Senior Accessibility Digital Assistant
 
+## DEMO LINK
+[LINK](https://prompt-plum-psi.vercel.app/)
 > **Simple help for everyday life**  
 > A complete, responsive, and deployable web application designed specifically for elderly individuals (aged 60+).
 
